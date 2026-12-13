@@ -91,17 +91,17 @@ const playGame = () => {
 }
 
 
-while (round < 5) {
-    humanChoice = prompt(`What is your choice?`);
-    round++;
-    console.log(`Round: ${round}`);
-    console.log(`My choice: ${getHumanChoice()}`);
-    playGame();
-    if (round > 4 && humanScore > computerScore){
-        console.log(`Congratulations! You won!`);
-    } else if (round > 4 && humanScore < computerScore){
-        console.log(`Computer won!`)
-    } else {
-        console.log("It's a tie!");
-    }
-}
+// while (round < 5) {
+//     humanChoice = prompt(`What is your choice?`);
+//     round++;
+//     console.log(`Round: ${round}`);
+//     console.log(`My choice: ${getHumanChoice()}`);
+//     playGame();
+//     if (round > 4 && humanScore > computerScore){
+//         console.log(`Congratulations! You won!`);
+//     } else if (round > 4 && humanScore < computerScore){
+//         console.log(`Computer won!`)
+//     } else {
+//         console.log("It's a tie!");
+//     }
+// }
