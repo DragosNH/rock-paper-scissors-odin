@@ -11,10 +11,6 @@ const rock = document.querySelector("#rock");
 const paper = document.querySelector("#paper");
 const scissors = document.querySelector("#scissors");
 
-console.log(rock);
-console.log(paper);
-console.log(scissors);
-
 
 
 
@@ -44,9 +40,19 @@ const getComputerChoice = () => {
 
 
 const getHumanChoice = choice => {
+    console.log(choice);
     return choice
 }
 
+rock.addEventListener("click", () => {
+    getHumanChoice("Rock");
+});
+paper.addEventListener("click", () => {
+    getHumanChoice("Paper");
+});
+scissors.addEventListener("click", () => {
+    getHumanChoice("Scissors");
+});
 
 
 
