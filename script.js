@@ -6,6 +6,16 @@ let humanScore = 0;
 let computerScore = 0;
 let round = 0;
 
+// ------ choices buttons ------
+const rock = document.querySelector("#rock");
+const paper = document.querySelector("#paper");
+const scissors = document.querySelector("#scissors");
+
+console.log(rock);
+console.log(paper);
+console.log(scissors);
+
+
 
 
 // ------ A function that returns computer's choices. ------
@@ -27,13 +37,15 @@ const getComputerChoice = () => {
 // console.log(`The computer chosed: ${getComputerChoice()}`);
 
 // ------ A function that returns the playe's choice. ------
-const getHumanChoice = () => {
+// const getHumanChoice = () => {
 
-    return humanChoice.charAt(0).toUpperCase() + humanChoice.slice(1).toLowerCase();
+//     return humanChoice.charAt(0).toUpperCase() + humanChoice.slice(1).toLowerCase();
+// }
+
+
+const getHumanChoice = choice => {
+    return choice
 }
-
-
-
 
 
 
