@@ -9,3 +9,10 @@ body{
 .icon{
     width: 75px;
 }
+
+.btn{
+    border: none;
+    border-radius: 50px;
+    margin: 15px;
+    padding: 15px;
+}
